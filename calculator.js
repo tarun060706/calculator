@@ -17,3 +17,8 @@ function calculator() {
     currentDisplay = result;
     document.querySelector("#display").value = currentDisplay;
 }
+
+function cut() {
+    currentDisplay = currentDisplay.slice(0,-1);
+     document.querySelector("#display").value = currentDisplay;
+}
